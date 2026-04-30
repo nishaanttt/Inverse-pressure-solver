@@ -1,8 +1,4 @@
-# DSA Steps Used in the Pipe Network Project
-
-This version is written for a Data Structures and Algorithms course. The
-hydraulic problem is still solved, but the main project structure is presented
-as graph algorithms plus search/iteration.
+# DSA Steps Used
 
 ## 1. Graph Representation
 
@@ -258,14 +254,3 @@ The network graph SVG shows:
 The adjacency matrix SVG shows graph connectivity. A filled cell means the row
 node is directly connected to the column node.
 
-## 11. Suggested Viva/Presentation Explanation
-
-The water distribution system is modeled as a graph. I first parse the EPANET
-file and store the network using hash maps. Then I build an adjacency list for
-efficient graph traversal and an adjacency matrix for DSA representation. BFS is
-used to find all nodes reachable from the input stations. DFS is used to find
-connected components and detect loops in the network. I also export SVG
-visualizations of the physical graph and adjacency matrix. Since looped pipe
-networks have nonlinear head-loss equations, I use Newton-Raphson iteration to
-balance flows and pressures. Finally, I use binary search to find the minimum
-source pressure that satisfies the required outlet pressure.
